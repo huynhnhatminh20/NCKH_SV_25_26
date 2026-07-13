@@ -1,0 +1,13 @@
+sentence-transformers
+transformers
+torch
+faiss-cpu
+rank-bm25
+PyMuPDF
+umap-learn
+scikit-learn
+rouge-score
+bert-score
+tqdm
+requests
+numpy
